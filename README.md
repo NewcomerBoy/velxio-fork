@@ -1,5 +1,17 @@
 # Velxio: Arduino & Embedded Board Emulator
 
+
+Yang ini hasil fork. Rencana pengembangannya adalah:
+- Penambahan board2 yang harus premium secara gratis
+- Board2 untuk embedded system seperti STM32 Nucleo F44RE
+- Integrasi dengan file CAD dan simulasi fisika
+- Penambahan sensor2 atau modul yang tersedia di Indonesia
+- Pembuatan ulang fitur2 pro menjadi gratis
+- 
+Tujuan: Semua bisa belajar robotika dengan gratis
+Benefit Pribadi: Pahala kalau niatnya lururs, proyek dipajang di linkedin, setiap perubahan dibuat seakan satu file pembelajaran (jadi nanti bisa sekalian belajar dan dipelajari ulang di kemudian hari)
+
+Makasih Mas David, semoga Allah berikan anda hidayah masuk islam.
 **Live at [velxio.dev](https://velxio.dev)**
 
 An open-source multi-board emulator and circuit simulator. Write Arduino C++, MicroPython, ESP-IDF or Python, compile it, and run it against real CPU emulation with 150+ interactive electronic components — all in your browser.
